@@ -1,7 +1,7 @@
 # Ejecutar
 
 ```bash
-cd libros-web
+cd Libros-web
 npm install
 npm run dev
 ```
@@ -13,6 +13,6 @@ Crear `.env.production` con `VITE_API_URL=http://IP_BACK:3000/api` y luego:
 
 ```bash
 npm ci && npm run build
+sudo cp -r dist/* /var/www/libros/
 ```
 
-Copiar `dist/` a Nginx.
