@@ -4,7 +4,7 @@ import { useRouter } from 'vue-router';
 import { crearLibro } from '../services/api';
 
 const router = useRouter();
-const form = reactive({ titulo: '', autor: '', anio: new Date().getFullanio() });
+const form = reactive({ titulo: '', autor: '', anio: new Date().getFullYear() });
 const error = ref('');
 
 const guardar = async () => {
